@@ -67,8 +67,8 @@ def parse_pipeline_messages(logs: str) -> tuple[list[str], list[str]]:
     return warnings, others
 
 
-st.set_page_config(page_title="PRF EPI Report", layout="wide")
-st.title("PRF EPI Quarterly Report Builder")
+st.set_page_config(page_title="Umpium Camp, Phop Phra Hospital EPI Report Builder", layout="wide")
+st.title("Umpium Camp, Phop Phra Hospital EPI Report Builder")
 st.caption("Upload a PRF source workbook and the report will be generated automatically.")
 
 if not PIPELINE_PATH.exists():
